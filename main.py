@@ -1,3 +1,9 @@
+"""Funniest Error Message for Real Life: one-line entry.
+
+Revision: keep the 404 framing, then escalate through restart and
+cache-clearing -- the two fixes everyone suggests -- before landing
+on the only real fix, getting out of bed.
+"""
 from pathlib import Path
 ENTRY = 'Error 404: Motivation not found; please restart Monday, clear your cache of excuses, and try getting out of bed again.'
 LIMIT = 200
