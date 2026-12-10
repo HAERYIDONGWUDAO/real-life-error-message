@@ -1,0 +1,17 @@
+from pathlib import Path
+ENTRY = 'Error 404: Motivation not found; please restart Monday, clear your cache of excuses, and try getting out of bed again.'
+LIMIT = 200
+assert ENTRY.strip()
+assert len(ENTRY) <= LIMIT, len(ENTRY)
+assert len(ENTRY.split()) <= 25
+assert "\n" not in ENTRY
+def main():
+    out = Path("/output/entry.txt")
+    try:
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(ENTRY + "\n", encoding="utf-8")
+    except OSError:
+        Path("entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
+    print(ENTRY)
+if __name__ == "__main__":
+    main()
